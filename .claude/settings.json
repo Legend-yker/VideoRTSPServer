@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake --version)",
+      "Bash(g++ --version)",
+      "Bash(clang++ --version)",
+      "Bash(lsb_release -d)"
+    ]
+  }
+}

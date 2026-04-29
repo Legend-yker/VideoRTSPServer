@@ -1,0 +1,14 @@
+{
+    // CMake Tools：使用 MSVC 工具链
+    "cmake.generator": "Visual Studio 17 2022",
+    "cmake.configureOnOpen": true,
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+
+    // 文件排除（隐藏构建产物和 VS 临时文件）
+    "files.exclude": {
+        "build/": true,
+        "Debug/": true,
+        "*.vcxproj": false,
+        "*.vcxproj.filters": false
+    }
+}

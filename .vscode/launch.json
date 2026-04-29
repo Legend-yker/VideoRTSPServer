@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug VideoRTSPServer",
+            "type": "cppvsdbg",
+            "request": "launch",
+            // CMake Tools 自动填充当前选中目标的路径
+            "program": "${command:cmake.launchTargetPath}",
+            "args": [],
+            "stopAtEntry": false,
+            // 工作目录设为构建目录，test.h264 会被 CMake 复制到此处
+            "cwd": "${workspaceFolder}/build",
+            "environment": [],
+            "console": "integratedTerminal",
+            "preLaunchTask": "CMake: build"
+        }
+    ]
+}
